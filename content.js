@@ -3622,7 +3622,7 @@ window.UNITS = [
    "file": "interactive/u14_string_sound.html",
    "hint": "調弦長、張力、線密度與諧波次數，看波速、頻率與空氣中聲波波長，並切換行進波看兩列反向波疊成駐波"
   },
-  "status": "planned",
+  "status": "done",
   "estDur": "約 15 分",
   "segWord": "小節",
   "sections": [
