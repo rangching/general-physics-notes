@@ -1735,7 +1735,7 @@ window.UNITS = [
    "file": "interactive/u07_energy_track.html",
    "hint": "調彈簧、loop 半徑、坡高與摩擦，看能量長條與位能曲線，判斷小車過不過 loop"
   },
-  "status": "planned",
+  "status": "done",
   "estDur": "約 15 分",
   "segWord": "小節",
   "sections": [
