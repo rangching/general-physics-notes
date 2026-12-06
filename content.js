@@ -4175,7 +4175,7 @@ window.UNITS = [
    "file": "interactive/u16_heat_rod.html",
    "hint": "換材料、調長度、截面積與兩端溫度，看熱流 H = kAΔT/L、溫度前緣與穩態分布；切換兩層疊合看熱阻相加"
   },
-  "status": "planned",
+  "status": "done",
   "estDur": "約 15 分",
   "segWord": "小節",
   "sections": [
