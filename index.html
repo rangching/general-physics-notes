@@ -437,6 +437,7 @@ function pickVol(id) {
   document.querySelectorAll(".voltabs button").forEach(b => b.classList.toggle("on", b.dataset.vol === id));
   document.querySelectorAll(".volpane").forEach(p => { p.hidden = p.dataset.vol !== id; });
 }
+window.pickVol = pickVol;  // 主程式包在 IIFE 內，inline onclick 需要全域名稱
 /* /GP-VOL */
 function viewHome() {
   const playlist = window.SERIES_PLAYLIST ? `<a class="btn ghost" href="${esc(window.SERIES_PLAYLIST)}" target="_blank" rel="noopener">系列播放清單 ↗</a>` : "";
